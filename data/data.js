@@ -7,9 +7,9 @@ window.__DATA__ = {
 
   // 元信息
   meta: {
-    version: "v4.60",
-    dataDate: "2026-12-09",
-    lastUpdate: "2026-12-09",
+    version: "v4.61",
+    dataDate: "2026-12-10",
+    lastUpdate: "2026-12-10",
     sourceRepo: "policy-analysis"
   },
 
